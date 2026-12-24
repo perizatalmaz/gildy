@@ -1,0 +1,65 @@
+.shop-background {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url('../assets/images/shop-back-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.shop-page {
+  max-width: 1900px;
+  margin: 0 auto;
+  padding: 30px 40px;
+  min-height: 100vh;
+}
+
+.page-header {
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  font-size: 20px;
+}
+
+.shop-potion-list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: auto;
+  column-gap: 20px;
+  row-gap: 30px;
+}
+
+.potion-item {
+  min-width: 0;
+}
+
+.shelf-image {
+  height: 80px;
+  width: 100%;
+  margin-top: -20px;
+  background-image: url('../assets/images/shelf.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  filter: drop-shadow(0 6px 5px rgba(0, 0, 0, 0.322));
+}
+
+.purchase-notification {
+  position: fixed;
+  top: 100px;
+  right: 40px;
+  z-index: 1000;
+  padding: 15px 25px;
+  border: 3px solid #c4537a;
+  border-radius: 10px;
+  background: #f18aae;
+  color: #791d38;
+  font-size: 25px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}

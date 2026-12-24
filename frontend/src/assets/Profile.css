@@ -1,0 +1,76 @@
+.collection-page {
+  max-width: 1610px;
+  margin: 0 auto;
+  padding: 30px 150px;
+  background: linear-gradient(140deg, #80a4da, #6b56a3, #7a4c83);
+  min-height: 100vh;
+}
+
+.page-header {
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  font-size: 20px;
+}
+
+.collection-info {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.collection-potion-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto;
+  column-gap: 30px;
+  row-gap: 30px;
+}
+
+.potion-item {
+  min-width: 0;
+}
+
+.shelf-image {
+  height: 80px;
+  width: 100%;
+  margin-top: -20px;
+  background-image: url('../assets/images/shelf.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+.task-summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 37px;
+}
+
+.task-summary h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.task-summary p,
+.active-task-link {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.active-task-link {
+  color: #1300bb;
+  text-decoration: none;
+  cursor: pointer;
+  text-shadow: 0 0 15px rgb(56, 1, 255);
+}
+
+.active-task-link:hover {
+  color: #21168a;
+}

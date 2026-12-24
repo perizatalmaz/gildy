@@ -1,0 +1,52 @@
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 30px;
+  box-sizing: border-box;
+  background: linear-gradient(140deg, #80a4da, #6b56a3, #7a4c83);
+}
+
+.intro {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.intro h1 {
+  font-size: 50px;
+  margin: 20px 0;
+}
+
+.intro h2 {
+  font-size: 25px;
+  font-weight: normal;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.intro-description {
+  max-width: 650px;
+  font-size: 20px;
+  margin: 20px auto 0;
+  line-height: 1.7;
+}
+
+.game-description {
+  max-width: 1400px;
+  margin: 30px auto;
+  padding: 30px 40px;
+  border: 3px solid #8f73af;
+  border-radius: 12px;
+  background: #d3bfe0cc;
+  box-sizing: border-box;
+  box-shadow: 0 8px 20px rgba(19, 15, 61, 0.418);
+}
+
+.game-description h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.game-description p {
+  line-height: 1.8;
+  margin: 12px 0;
+}

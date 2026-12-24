@@ -1,0 +1,451 @@
+.alchemy-page {
+  max-width: 1610px;
+  margin: 0 auto;
+  padding: 30px 150px;
+  background: linear-gradient(140deg, #80a4da, #6b56a3, #7a4c83);
+  min-height: 100vh;
+}
+
+.page-header {
+  margin-bottom: 35px;
+}
+
+.page-header h1 {
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  font-size: 20px;
+  color: #000000;
+}
+
+.no-active-task {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.shelf-section {
+  margin-bottom: 45px;
+}
+
+.shelf-section h2,
+.mixing-section h2 {
+  margin-bottom: 18px;
+}
+
+.shelf {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.shelf-items {
+  display: flex;
+  flex: 1;
+  gap: 16px;
+  overflow: visible;
+  min-width: 0;
+}
+
+.shelf {
+  position: relative;
+  padding-bottom: 45px;
+}
+
+.shelf-items {
+  position: relative;
+  z-index: 1;
+}
+
+.shelf::after {
+  content: '';
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  bottom: -40px;
+  height: 80px;
+  background-image: url('../assets/images/shelf.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+.shelf-section .shelf {
+  padding: 20px 25px 110px;
+  border: 4px solid #584a46;
+  border-radius: 18px;
+  background-image: url('../assets/images/shop-back-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.shelf-section .shelf::after {
+  bottom: 13px;
+}
+
+.small-potion-card {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 190px;
+  padding: 18px 12px;
+  border: 3px solid #c3a8c9;
+  border-radius: 12px;
+  background: #ebd5ec;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.small-potion-card:hover {
+  background: #ba95df;
+  border-color: #8d6cad;
+  transform: translateY(-3px);
+}
+
+.small-potion-card.is-selected {
+  border-color: #8760aa;
+  background: #ba95df;
+}
+
+.potion-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75px;
+  margin-bottom: 8px;
+}
+
+.potion-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 5px rgba(90, 62, 73, 0.37));
+}
+
+.small-potion-card h3 {
+  font-size: 19px;
+  margin: 5px 0;
+}
+
+.small-potion-card p {
+  font-size: 15px;
+  margin: 8px 0;
+}
+
+.potion-rarity {
+  color: #5a228f;
+  font-size: 19px;
+}
+
+.select-label,
+.selected-label {
+  display: block;
+  margin-top: 12px;
+  font-size: 15px;
+  color: #614b7c;
+}
+
+.selected-label {
+  font-size: 15px;
+  color: #1300bb;
+  font-weight: bold;
+  text-shadow: 0 0 15px rgb(56, 1, 255);
+}
+
+.info-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.info-button img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: translateX(-3px);
+}
+
+.arrow-button {
+  width: 36px;
+  height: 45px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 8px;
+  background: #eee;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.arrow-button:hover:not(:disabled) {
+  background: #ddd;
+}
+
+.arrow-button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.mixing-section {
+  margin-top: 35px;
+}
+
+.section-description {
+  margin-top: 70px;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.mixing-slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 25px;
+  border: 4px solid #4d252f;
+  border-radius: 18px;
+  background-image: url('../assets/images/alchemy-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.slot-column {
+  min-width: 0;
+}
+
+.mixing-slot {
+  position: relative;
+  min-height: 280px;
+  border: 2px dashed #bbb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.mixing-slot.slot-filled {
+  border: 2px solid #ddd;
+  background: #fff;
+  display: block;
+}
+
+.result-slot {
+  border-color: #9b78bd;
+  background: #faf7fc;
+  cursor: default;
+}
+
+.empty-slot {
+  text-align: center;
+  color: #7a7a7a;
+  font-size: 20px;
+}
+
+.plus-icon {
+  display: block;
+  font-size: 42px;
+  font-weight: 300;
+  color: #7a7a7a;
+}
+
+.empty-slot p {
+  margin-top: 8px;
+}
+
+.remove-hint {
+  display: block;
+  text-align: center;
+  color: #7a7a7a;
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+.mix-error {
+  color: #c0392b;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.mix-button {
+  display: block;
+  margin: 28px auto 0;
+  padding: 13px 35px;
+  border: none;
+  border-radius: 8px;
+  background: #7a68cc;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mix-button:hover:not(:disabled) {
+  background: #5343a5;
+}
+
+.mix-button:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-window {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border-radius: 14px;
+  background: white;
+}
+
+.modal-window h2 {
+  margin: 0 35px 20px 0;
+}
+
+.alchemy-task {
+  margin-bottom: 30px;
+}
+
+.task-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.task-heading h2 {
+  margin: 0;
+}
+
+.task-status {
+  padding: 0;
+  margin-top: 0px;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: normal;
+  color: #1300bb;
+  cursor: pointer;
+  text-shadow: 0 0 15px rgb(56, 1, 255);
+}
+
+.task-status:hover {
+  color: #21168a;
+}
+
+.task-details {
+  margin-top: 15px;
+  padding: 15px 20px;
+  border: 3px solid #ac9ece;
+  border-radius: 10px;
+  background: #d9d5ee;
+}
+
+.modal-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.modal-heading h2 {
+  margin: 0;
+}
+
+.check-task-button {
+  padding: 10px 16px;
+  border: 2px solid #a76f90;
+  border-radius: 8px;
+  background: #c57ba4;
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+.check-task-button:hover {
+  background: #ad638b;
+}
+
+.task-check-message {
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.task-check-message.success {
+  font-size: 25px;
+  color: #3d1e70;
+  text-shadow: 3px 3px 10px rgba(54, 11, 90, 0.705);
+}
+
+.task-check-message.error {
+  font-size: 25px;
+  color: #5e051b;
+  text-shadow: 3px 3px 10px rgba(26, 4, 1, 0.705);
+}
+
+.recipes-section {
+  margin-bottom: 0px;
+}
+
+.recipes-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.recipes-heading h2 {
+  margin: 0;
+}
+
+.recipes-section .shelf::after {
+  background-image: none;
+  background: #430c4e7c;
+  height: 6px;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  border-radius: 3px;
+}
+
+.recipe-notification {
+  position: fixed;
+  top: 100px;
+  right: 40px;
+  z-index: 1000;
+  padding: 15px 25px;
+  border: 3px solid #c4537a;
+  border-radius: 10px;
+  background: #f18aae;
+  color: #791d38;
+  font-size: 25px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}

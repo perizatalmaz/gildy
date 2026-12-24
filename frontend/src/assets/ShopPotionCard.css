@@ -1,0 +1,136 @@
+.shop-potion-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    "image summary"
+    "stats stats";
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 3px solid #c3a8c9;
+  border-radius: 12px;
+  background: #ebd5ec;
+}
+
+.potion-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  min-width: 110px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: visible;
+  transform: translateX(15px);
+}
+
+.potion-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 5px rgba(90, 62, 73, 0.37));
+}
+
+.potion-summary {
+  grid-area: summary;
+  min-width: 0;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.potion-summary h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  padding-top: 15px;
+}
+
+.rarity {
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: #c57ba4;
+  font-size: 15px;
+}
+
+.potion-effect {
+  font-size: 18px;
+  color: #5a228f;
+  margin: 0;
+  text-shadow: 0 0 15px rgba(107, 13, 150, 0.81);
+}
+
+.potion-stats {
+  grid-area: stats;
+  min-width: 0;
+}
+
+.potion-stats p {
+  margin: 7px 0;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.potion-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 2px solid #a76f90;
+  font-weight: bold;
+}
+
+.purchase-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-button {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #bba4b1;
+  border-radius: 7px;
+  background: #fff2fc;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.quantity-button:disabled {
+  cursor: not-allowed;
+}
+
+.quantity {
+  min-width: 20px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.buy-button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #a53e72;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.buy-button:disabled {
+  background: #b9839e;
+  cursor: not-allowed;
+}
+
+.buy-button:not(:disabled):hover {
+  background: #813059;
+}
